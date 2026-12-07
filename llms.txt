@@ -1,6 +1,6 @@
 # Kronos Fusion Energy — /metrovolt
 
-> 330 pages. Design-and-simulation stage; open, no economics.
+> 330 pages. Pre-construction (construction begins Q2 2027); open, no economics.
 
 - [24/7 Power For AI Compute](https://kronosfusionenergy.com/metrovolt/24-7-power-for-ai-compute.html): Model training and inference run continuously, so the power source must run continuously too — the burner is designed fo
 - [Air-Cooled vs Liquid-Cooled Data Centers](https://kronosfusionenergy.com/metrovolt/air-cooled-vs-liquid-cooled-datacenters.html): Inside the building, cooling ranges from air handlers to direct liquid cooling; the choice affects on-site water but not
